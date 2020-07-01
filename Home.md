@@ -1,0 +1,1 @@
+HTML Document Explorer requires administrator priviliges. It does not appear to work properly with the last versions of Internet Explorer.
